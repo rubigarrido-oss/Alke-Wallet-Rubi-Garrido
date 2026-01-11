@@ -1,0 +1,69 @@
+/* 1. Variables de Color para facilitar cambios rápidos */
+:root {
+    --primary-color: #1a237e;    /* Azul oscuro financiero */
+    --secondary-color: #2e7d32;  /* Verde para depósitos/éxito */
+    --accent-color: #ffc107;     /* Amarillo para alertas o resaltar */
+    --light-bg: #f4f7f6;
+}
+
+/* 2. Estilo General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    color: #333;
+}
+
+/* 3. Personalización del Header */
+header.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+/* 4. Estilo para las Tarjetas (Cards) */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efecto de levitación al pasar el mouse */
+}
+
+/* 5. Personalización del Saldo en el Menú */
+#balanceDisplay {
+    color: var(--secondary-color);
+    letter-spacing: -1px;
+}
+
+/* 6. Botones personalizados */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #0d145a;
+    border-color: #0d145a;
+}
+
+.btn-success {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+/* 7. Estilo para la Tabla de Transacciones */
+.table thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+/* 8. Estilos para el Login */
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+}
